@@ -1,0 +1,31 @@
+# Environment variables & secrets
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyCharm / JetBrains IDEs
+.idea/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
